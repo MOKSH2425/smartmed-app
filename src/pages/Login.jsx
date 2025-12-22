@@ -20,7 +20,7 @@ const Login = () => {
     }
 
     // SIMULATE API CALL
-    // In a real app, you would send this data to a backend here.
+    // In a real app, I would send this data to a backend here.
     
     // 1. Set the "Ticket"
     localStorage.setItem('isLoggedIn', 'true');

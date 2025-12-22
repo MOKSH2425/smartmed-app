@@ -52,12 +52,12 @@ const Header = () => {
     setIsMenuOpen(!isMenuOpen);
   };
 
-  // --- THE FIX IS HERE ---
+  
   const handleLogout = (e) => {
     e.preventDefault();
     setIsMenuOpen(false);
     
-    // DESTROY THE TICKET!
+    
     localStorage.removeItem('isLoggedIn'); 
     
     toast.success("Logged out successfully 👋");

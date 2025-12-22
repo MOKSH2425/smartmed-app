@@ -3,7 +3,7 @@
   line-height: 1.5;
   font-weight: 400;
 
-  /* --- LIGHT MODE (Updated: "Platinum Blue" Theme) --- */
+  /* --- LIGHT MODE --- */
   
   /* 1. New Background: Not white! It is a soft, cool gray-blue. */
   --bg-color: #eef2f6;       
@@ -23,7 +23,7 @@
   --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
 }
 
-/* --- DARK MODE (Midnight Sci-Fi Theme - Unchanged) --- */
+/* --- DARK MODE --- */
 body.dark-mode {
   --bg-color: #0f172a !important;   /* Deep Midnight Blue */
   --text-color: #e2e8f0 !important; /* Soft White */

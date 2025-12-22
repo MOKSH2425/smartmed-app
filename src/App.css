@@ -9,7 +9,7 @@ body {
   color: #1f2937;
 }
 
-/* --- HERO SECTION (Moved from your HTML <style> tag) --- */
+
 .hero {
   background: linear-gradient(135deg, #2563eb, #1d4ed8);
   color: white;
@@ -27,7 +27,7 @@ body {
   margin-bottom: 2rem;
 }
 
-/* --- YOUR ORIGINAL CSS --- */
+
 
 /* Buttons */
 .btn {

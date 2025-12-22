@@ -16,7 +16,7 @@ import MedicalReports from './pages/MedicalReports';
 import SymptomChecker from './pages/SymptomChecker';
 import Profile from './pages/Profile';
 import Settings from './pages/Settings';
-import Chat from './pages/Chat'; // If you added this
+import Chat from './pages/Chat'; 
 import Login from './pages/Login';
 import Signup from './pages/Signup';
 
